@@ -43,6 +43,8 @@ services:
       - ollama-models:/root/.ollama
     networks:
       - llmnet
+    command: >
+      sh -c "ollama pull llama3.1 && ollama serve"
 
 networks:
   llmnet:
