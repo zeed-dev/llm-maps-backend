@@ -16,7 +16,7 @@ Valid:
 curl -X POST http://localhost:8080/chat \
   -H "Content-Type: application/json" \
   -H "x-api-key: XXXXXX" \
-  -d '{"message":"dimana masjid","location":{"lat":-8.597081,"lng":116.100487}}'
+  -d '{"message":"Where is the nearest mosque?","location":{"lat":-8.597081,"lng":116.100487}}'
 ```
 Invalid Message:
 ```
@@ -36,7 +36,7 @@ Unauthorized:
 ```
 curl -X POST http://localhost:8080/chat \
   -H "Content-Type: application/json" \
-  -d '{"message":"dimana masjid","location":{"lat":-8.597081,"lng":116.100487}}'
+  -d '{"message":"Where is the nearest mosque?","location":{"lat":-8.597081,"lng":116.100487}}'
 ```
 
 ## Embed
@@ -57,7 +57,7 @@ curl "http://localhost:8080/embed?q=masjid"
 Backend API for LLM-powered location and directions search using Google Maps and OpenWebUI.
 
 ## Features
-- Find places (e.g. masjid, restaurant) near a location
+- Find places (e.g. mosque, restaurant) near a location
 - Get directions between two locations
 - LLM router for natural language queries
 - Rate limiting, security, and logging
@@ -73,7 +73,7 @@ Backend API for LLM-powered location and directions search using Google Maps and
 - Request body:
   ```json
   {
-    "message": "dimana masjid",
+    "message": "Where is the nearest mosque?",
     "location": { "lat": -8.597081, "lng": 116.100487 }
   }
   ```
